@@ -1,0 +1,15 @@
+{
+  "name": "dev-issue-workflow",
+  "version": "1.0.0",
+  "description": "SDD+TDD統合自動開発ワークフロー。IssueからPR作成までを自律的に完結させます。",
+  "author": "ku",
+  "commands": [
+    "commands/dev-issue.md"
+  ],
+  "agents": [
+    "agents/planner.md",
+    "agents/tdd-guide.md",
+    "agents/code-reviewer.md",
+    "agents/security-reviewer.md"
+  ]
+}
